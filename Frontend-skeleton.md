@@ -1,7 +1,7 @@
 ## About
 Frontend Skeleton is the general boilerplate for frontend web development, built on top of Node.js, containing modern web development tools such as Webpack, Babel and Browsersync.
 It's main goal is to stay productive and following best practices. 
-You can find it in the POSSIBLE gitlab: https://gitlab.possible.hu/frontend/skeleton
+You can find it in here: https://github.com/peterschmiz/skeleton
 The latest version is V4, to use it please check out the v4 branch.
 
 ## Frontend Skeleton's Tech-stack
